@@ -1,6 +1,7 @@
 Welcome to the blog388.github.io wiki!
 
 
+
 ===============
 X79/X99的三缓普遍大，只要主频不太低，游戏性能不会差，基本介于Zen和Zen2之间
 
